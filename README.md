@@ -11,7 +11,7 @@ This project implements an image classification model using Convolutional Neural
 
 ## 🛠 Tech Stack
 - Python
-- TensorFlow / PyTorch (mention what you used)
+- TensorFlow / PyTorch
 - Google Colab
 
 ## 📊 Results
